@@ -1,6 +1,6 @@
 module github.com/timsutton/speedwagon
 
-go 1.22
+go 1.23
 
 toolchain go1.26.3
 
@@ -22,7 +22,7 @@ require (
 )
 
 require (
-	github.com/cavaliergopher/grab/v3 v3.0.1
+	github.com/cavaliergopher/grab/v3 v3.1.0
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/mattn/go-runewidth v0.0.16 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
